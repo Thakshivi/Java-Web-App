@@ -28,7 +28,7 @@
 	<nav class="navbar navbar-expand-lg navbar-light sticky-top">
 		<div class="container-fluid px-4">
 			<a class="navbar-brand" href="${homeUrl}">
-				<i class="fas fa-rocket"></i> Rushi Technologies
+				<i class="fas fa-rocket"></i> Thakshivi Technologies
 			</a>
 			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
 				<span class="navbar-toggler-icon"></span>
