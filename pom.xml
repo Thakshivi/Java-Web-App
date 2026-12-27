@@ -40,7 +40,6 @@
         <sonar.java.binaries>target/classes</sonar.java.binaries>
         <sonar.exclusions>**/*.css</sonar.exclusions>
         <sonar.host.url>http://3.25.253.6:9000/</sonar.host.url>
-        <sonar.login>admin</sonar.login>
         <sonar.token>${env.SONAR_TOKEN}</sonar.token>
         <sonar.projectKey>java-web-app</sonar.projectKey>
     </properties>
