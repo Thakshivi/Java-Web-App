@@ -41,7 +41,8 @@
         <sonar.exclusions>**/*.css</sonar.exclusions>
         <sonar.host.url>http://3.25.253.6:9000/</sonar.host.url>
         <sonar.login>admin</sonar.login>
-        <sonar.password>squ_66339bfa613ec1d4e542b8a90c169c5fc66d3361</sonar.password>
+        <sonar.token>${env.SONAR_TOKEN}</sonar.token>
+        <sonar.projectKey>java-web-app</sonar.projectKey>
     </properties>
 
     <dependencies>
